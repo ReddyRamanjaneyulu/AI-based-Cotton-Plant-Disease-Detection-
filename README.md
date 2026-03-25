@@ -1,0 +1,1 @@
+# AI-based-Cotton-Plant-Disease-Detection-
